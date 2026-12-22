@@ -1,0 +1,19 @@
+{
+  "name": "Blockchain Development Skill Badge",
+  "description": "Demonstration digital credential for a Solidity smart contract classroom project. Non-transferable. Not an official academic qualification.",
+  "image": "ipfs://bafkreicqb44r53fx6kw3srpujpbky7ldlsvm52fjoo3ibsk6hu2r52wc5e",
+  "attributes": [
+    {
+      "trait_type": "Skill",
+      "value": "Solidity Smart Contract Development"
+    },
+    {
+      "trait_type": "Course",
+      "value": "Blockchain Technology"
+    },
+    {
+      "trait_type": "Transferable",
+      "value": "No"
+    }
+  ]
+}

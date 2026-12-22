@@ -1,0 +1,90 @@
+{
+  "network": "Local Ganache simulated Ethereum, not Sepolia or Remix VM",
+  "compiler": "0.8.20+commit.a1b79de6.Emscripten.clang",
+  "openzeppelin": "5.0.2",
+  "metadata": "Placeholder URI for local-only test; not uploaded to IPFS",
+  "tests": [
+    {
+      "name": "Voucher deployment",
+      "address": "0xe78A0F7E598Cc8b0Bb87894B0F60dD2a88d6a8Ab",
+      "hash": "0xf3c9fb1efdfa50b64c1d4a36f3e721a13f85f22222c4e9b9cfc6b3ec71f99f32",
+      "block": 1,
+      "status": 1
+    },
+    {
+      "name": "ERC20 owner mint 100",
+      "hash": "0x226ac6ac0ae9c9c9c350359188c9af1823bc5697411a7a99b946c3f694f10969",
+      "block": 2,
+      "status": 1,
+      "gas": "71237"
+    },
+    {
+      "name": "ERC20 initial balance/supply",
+      "balance": "100",
+      "supply": "100"
+    },
+    {
+      "name": "ERC20 customer mint rejected",
+      "hash": "0x20fa42e1037c2411ecad2ff8769357a2bc37ea66afdab7b1e77cacac5eff6430",
+      "block": 3,
+      "status": 0,
+      "revert": "OwnableUnauthorizedAccount"
+    },
+    {
+      "name": "ERC20 customer transfer 10",
+      "hash": "0x988e28b58045f63c5395b5c66f8c0e99686b546aa06b5532ecaeac96ac19a3d6",
+      "block": 4,
+      "status": 1,
+      "gas": "52100"
+    },
+    {
+      "name": "ERC20 final balances",
+      "customer": "90",
+      "other": "10"
+    },
+    {
+      "name": "SkillBadge deployment",
+      "address": "0xCfEB869F69431e42cdB54A4F4f105C19C080A601",
+      "hash": "0x54850d96bb27dacb57b6a698a9a71e34d8f642c763c16f545d2c380e756c9d3d",
+      "block": 5,
+      "status": 1
+    },
+    {
+      "name": "ERC721 owner mint",
+      "hash": "0x4503df4146fb3773c0e4562e98879377c16138aa4baea0a13a6ed1164a8095f4",
+      "block": 6,
+      "status": 1,
+      "gas": "104909"
+    },
+    {
+      "name": "ERC721 owner, balance, URI",
+      "owner": "0xFFcf8FDEE72ac11b5c542428B35EEF5769C409f0",
+      "balance": "1",
+      "uri": "ipfs://PLACEHOLDER_NOT_PINNED"
+    },
+    {
+      "name": "ERC721 holder transfer rejected",
+      "hash": "0x4c228e053098b23c042ec4ec6fa2c6b8668e8edccad1b7143b419c5d043e43e8",
+      "block": 7,
+      "status": 0,
+      "revert": "NonTransferable"
+    },
+    {
+      "name": "ERC721 holder safe transfer rejected",
+      "hash": "0xdae58beacebf9410443c1a173ed4612466636ef7d2d2a0b20903d5e14fdaab78",
+      "block": 8,
+      "status": 0,
+      "revert": "NonTransferable"
+    },
+    {
+      "name": "ERC721 owner unchanged",
+      "owner": "0xFFcf8FDEE72ac11b5c542428B35EEF5769C409f0",
+      "balance": "1"
+    }
+  ],
+  "accounts": {
+    "owner": "0x90F8bf6A479f320ead074411a4B0e7944Ea8c9C1",
+    "customer": "0xFFcf8FDEE72ac11b5c542428B35EEF5769C409f0",
+    "other": "0x22d491Bde2303f2f43325b2108D26f1eAbA1e32b"
+  }
+}
